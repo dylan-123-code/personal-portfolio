@@ -1,4 +1,82 @@
-<section id="projects">
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>黃鼎丞 | 個人簡歷網站</title>
+  <style>
+    :root { --primary: #2563eb; --bg: #f8fafc; --card: #ffffff; --text: #1e293b; }
+    * { box-sizing: border-box; scroll-behavior: smooth; }
+    body { font-family: "Noto Sans TC", sans-serif; margin: 0; background: var(--bg); color: var(--text); line-height: 1.6; }
+    nav { background: var(--card); padding: 1rem 2rem; position: sticky; top: 0; box-shadow: 0 2px 8px rgba(0,0,0,0.06); display: flex; justify-content: space-between; align-items: center; z-index: 100; }
+    nav a { text-decoration: none; color: var(--text); margin-left: 1.2rem; font-weight: 500; transition: color 0.3s; }
+    nav a:hover { color: var(--primary); }
+    .container { max-width: 960px; margin: 0 auto; padding: 2rem 1.2rem; }
+    section { margin-bottom: 3rem; }
+    h2 { border-left: 4px solid var(--primary); padding-left: 0.75rem; margin-bottom: 1.5rem; }
+    .profile { background: var(--card); padding: 2rem; border-radius: 12px; display: flex; align-items: center; gap: 1.5rem; box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+    .avatar { width: 96px; height: 96px; border-radius: 50%; background: #dbeafe; display: flex; align-items: center; justify-content: center; font-size: 2rem; font-weight: bold; color: var(--primary); flex-shrink: 0; }
+    .timeline { border-left: 3px solid var(--primary); padding-left: 1.5rem; margin-left: 0.5rem; }
+    .timeline-item { margin-bottom: 1.5rem; position: relative; }
+    .timeline-item::before { content: ""; width: 12px; height: 12px; background: var(--primary); border-radius: 50%; position: absolute; left: -1.9rem; top: 0.4rem; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
+    .card { background: var(--card); padding: 1.5rem; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); transition: transform 0.25s ease, box-shadow 0.25s ease; }
+    .card:hover { transform: translateY(-5px); box-shadow: 0 8px 20px rgba(0,0,0,0.1); }
+    .role { display: inline-block; background: #eff6ff; color: var(--primary); font-size: 0.85rem; padding: 0.2rem 0.6rem; border-radius: 6px; margin-top: 0.5rem; }
+    footer { text-align: center; padding: 1.5rem; color: #64748b; font-size: 0.9rem; }
+    @media (max-width: 600px) {
+      .profile { flex-direction: column; text-align: center; }
+      .grid-3 { grid-template-columns: 1fr; }
+      nav { flex-direction: column; gap: 0.5rem; }
+      nav a { margin: 0 0.6rem; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <strong>黃鼎丞 Portfolio</strong>
+    <div>
+      <a href="#about">個人資訊</a>
+      <a href="#skills">技能展示</a>
+      <a href="#experience">成長經歷</a>
+      <a href="#projects">作品集</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <section id="about" class="profile">
+      <div class="avatar">黃</div>
+      <div>
+        <h1 style="margin:0 0 0.5rem 0;">黃鼎丞 (Dylan Huang)</h1>
+        <p style="margin:0 0 0.5rem 0;">熱愛資訊組織、視覺呈現與團隊協作</p>
+        <p style="margin:0;">聯絡信箱：<a href="mailto:dylanhuang111@gmail.com">dylanhuang111@gmail.com</a></p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>技能展示</h2>
+      <p>技能區塊建置中...</p>
+    </section>
+
+    <section id="experience">
+      <h2>工作與社團經歷時間軸</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <strong>高中｜北區大隊接力比賽參賽選手</strong>
+          <p>代表學校參加北區大隊接力比賽，在接棒默契與高強度競賽中培養抗壓性與團隊精神。</p>
+        </div>
+        <div class="timeline-item">
+          <strong>高中｜籃球社社員</strong>
+          <p>參與籃球社日常訓練與團隊戰術配合，鍛鍊體能並學習與隊友溝通協調。</p>
+        </div>
+        <div class="timeline-item">
+          <strong>國中｜陶笛社社員</strong>
+          <p>學習吹奏技巧與合奏配合，累積舞台表演經驗與持之以恆的練習態度。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
       <h2>專案作品集</h2>
       <div class="grid-3">
         <div class="card">
@@ -18,3 +96,8 @@
         </div>
       </div>
     </section>
+  </div>
+
+  <footer>© 2026 黃鼎丞 (Dylan Huang) | 聯絡信箱：dylanhuang111@gmail.com</footer>
+</body>
+</html>
